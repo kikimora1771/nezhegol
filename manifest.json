@@ -1,0 +1,21 @@
+{
+  "name": "Нежеголь — Натуральная молочная продукция",
+  "short_name": "Нежеголь",
+  "description": "АО «Шебекинский маслодельный завод» — производитель натуральной молочной продукции с 1948 года",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fefefe",
+  "theme_color": "#e6a21a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "food", "shopping"],
+  "lang": "ru",
+  "dir": "ltr"
+}

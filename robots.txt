@@ -1,0 +1,19 @@
+# robots.txt for nezhegol.ru
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://nezhegol.ru/sitemap.xml
+
+# Host
+Host: https://nezhegol.ru
+
+# Crawl-delay (optional, for politeness)
+Crawl-delay: 10
+
+# Disallow admin/private areas (if any)
+Disallow: /assets/js/
+Disallow: /assets/css/
+Disallow: /assets/fonts/
+Disallow: /*.json$
+Disallow: /*.xml$
